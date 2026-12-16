@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App - Live Weather</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg"></div>
+<div class="container">
+  <div class="search-box">
+    <input id="cityInput" placeholder="Search city... Example: Hyderabad, London" value="Visakhapatnam">
+    <button onclick="searchWeather()">Search</button>
+  </div>
+
+  <div class="main-card">
+    <h1 id="cityName">Visakhapatnam</h1>
+    <p id="dateText">Loading...</p>
+    <div class="temp-row">
+      <div class="temp" id="temp">--°</div>
+      <div class="icon" id="weatherIcon">☀️</div>
+    </div>
+    <h2 id="condition">Sunny</h2>
+    <p id="feelsLike">Feels like --°</p>
+  </div>
+
+  <div class="details">
+    <div class="detail-card"><span>💧 Humidity</span><b id="humidity">--%</b></div>
+    <div class="detail-card"><span>💨 Wind</span><b id="wind">-- km/h</b></div>
+    <div class="detail-card"><span>🌧️ Rain</span><b id="rain">-- mm</b></div>
+    <div class="detail-card"><span>☀️ UV Index</span><b id="uv">--</b></div>
+  </div>
+
+  <div class="forecast-card">
+    <h3>7-Day Forecast</h3>
+    <div id="forecast"></div>
+  </div>
+
+  <p class="footer">Made by lirishma128 | Live Data from Open-Meteo</p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
