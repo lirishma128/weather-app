@@ -13,7 +13,4 @@ A beautiful, premium weather app with real live data. No API key needed.
 - HTML, CSS, JavaScript
 - Open-Meteo Free API
 
-## Live Demo
-https://lirishma128.github.io/weather-app/
-
 Created by lirishma128
